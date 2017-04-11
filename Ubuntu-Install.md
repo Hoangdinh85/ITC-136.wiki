@@ -1,5 +1,6 @@
-This documents how to install Ubuntu on a VM.
+This documents shows how to install Ubuntu on a VM.
 
-**1**Download ubuntu 16.04 lts[download ubuntu](http://releases.ubuntu.com/)
-**2**Open Hyper VM
-**3**Install Ubuntu to virtual Machine
+## **1**Download ubuntu 16.04 lts[download ubuntu](http://releases.ubuntu.com/)
+## **2**Open Hyper VM
+## **3**Install Ubuntu to virtual Machine
+
