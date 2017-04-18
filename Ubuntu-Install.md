@@ -29,7 +29,7 @@ This documents shows how to install Ubuntu on a VM.
 9.Chose English (US) for keyboard layout
 10.Selected Continue
 11.In Your name: type your preferred username
-12.I let it automatically make a computer name and username
+12.Let it automatically make a computer name and username
 13.Entered password twice
 14.Checked off “log in automatically”
 15.Selected Continue
