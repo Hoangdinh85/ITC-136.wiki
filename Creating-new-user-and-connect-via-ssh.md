@@ -28,3 +28,13 @@
 
 3. enter the password.
  
+** Install SSH Server**
+
+1. apt-get install vim
+
+2. apt-get install openssh-server
+
+3. cd /etc/ssh
+
+**Finding your IP address**
+Type: ifconfig -a
