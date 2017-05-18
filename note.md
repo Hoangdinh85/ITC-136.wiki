@@ -45,3 +45,20 @@ once we're there
 * :w writes the file without quiting
 * :wq writes and quits but if there is an error it will stop
 * :q! quits without writing the file
+
+
+* search and replace (the most obtuse of vim commands)
+Example :%s/1/one/g
+* : puts us into command mode
+
+* %s tells us to search and replace through the entire file
+
+* / 1 is the thing we are searching for and replacing
+
+* / one is thing we are replacing /1 with
+
+* / g means to it globally
+
+*  * this command will turn 111 into oneoneone or 102 into one02
+
+
