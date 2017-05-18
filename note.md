@@ -53,12 +53,16 @@ Example :%s/1/one/g
 
 * %s tells us to search and replace through the entire file
 
-* / 1 is the thing we are searching for and replacing
+* /1 is the thing we are searching for and replacing
 
-* / one is thing we are replacing /1 with
+* /one is thing we are replacing /1 with
 
-* / g means to it globally
+* /g means to it globally
 
 *  * this command will turn 111 into oneoneone or 102 into one02
+
+
+
+* :set paste  allow you to paste and retain formatting
 
 
